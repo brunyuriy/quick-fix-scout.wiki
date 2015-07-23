@@ -16,7 +16,7 @@ MyType in DO_NOT_DELETE_Observation_My Project
 ## Workaround ##
 Note: If you are already using working sets (WS) in Eclipse you can skip to step #3.
 
-  1. Create a WS called QFS and add all shadow projects into this WS (Note: If you are using the final version of the plug-in, this should be already done, so you can skip it. [Checking](Installation#Checking_for_Updates.md) plug-in version.)
+  1. Create a WS called QFS and add all shadow projects into this WS (Note: If you are using the final version of the plug-in, this should be already done, so you can skip it. [Checking](https://github.com/brunyuriy/quick-fix-scout/wiki/Installation) plug-in version.)
     * `Down arrow ⇒ Top Level Elements ⇒ Working Sets`
     * `Down arrow ⇒ Configure Working Sets`
     * New
@@ -35,7 +35,7 @@ Note: If you are already using working sets (WS) in Eclipse you can skip to step
 
 In the above instructions, `Down Arrow` is in the red box in this image:
 
-http://wiki.quick-fix-scout.googlecode.com/hg/screen_shots/Eclipse_PackageExplorer.PNG
+![Eclipse Package Explorer](http://wiki.quick-fix-scout.googlecode.com/hg/screen_shots/Eclipse_PackageExplorer.PNG)
 
 # Shadow ("DO\_NOT\_DELETE_") Projects in Navigator View #_
 
@@ -49,7 +49,7 @@ DO_NOT_DELETE_Speculation_...
 ## Workaround ##
 Note: If you are already using working sets (WS) in Eclipse you can skip to step #3.
 
-  1. Create a WS called QFS and add all shadow projects into this WS (Note: If you are using the final version of the plug-in, this should be already done, so you can skip it. [Checking](Installation#Checking_for_Updates.md) plug-in version.)
+  1. Create a WS called QFS and add all shadow projects into this WS (Note: If you are using the final version of the plug-in, this should be already done, so you can skip it. [Checking](https://github.com/brunyuriy/quick-fix-scout/wiki/Installation) plug-in version.)
     * `Down arrow ⇒ Top Level Elements ⇒ Working Sets`
     * `Down arrow ⇒ Configure Working Sets`
     * New
@@ -67,7 +67,7 @@ Note: If you are already using working sets (WS) in Eclipse you can skip to step
 
 In the above instructions, `Down Arrow` is in the red box in this image:
 
-http://wiki.quick-fix-scout.googlecode.com/hg/screen_shots/Eclipse_PackageExplorer.PNG
+![EclipsePackage Explorer](http://wiki.quick-fix-scout.googlecode.com/hg/screen_shots/Eclipse_PackageExplorer.PNG)
 
 # Shadow ("DO\_NOT\_DELETE_") Projects in Problems View #_
 

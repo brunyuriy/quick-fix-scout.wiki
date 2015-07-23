@@ -9,13 +9,13 @@
   }
 ```
 > You will see: <br> <br>
-<blockquote><img src='http://wiki.quick-fix-scout.googlecode.com/hg/screen_shots/QFS_Tutorial_Code1_with_annotations.png' />
+<blockquote><img src='https://github.com/brunyuriy/quick-fix-scout/wiki/QFS_Tutorial_Code1_with_annotations.png' />
 </blockquote><ul><li>Note that:<br>
 <ol><li><code>string</code> is underlined, indicating a compilation error.<br>
 </li><li>On the left of line 3, a red icon with an X indicates that Eclipse can suggest fixes for this compilation error.<br>
 </li><li>At the top, a <code>*</code> precedes <code>QFSTutorial</code>, indicating the file is unsaved.<br>
 </li></ol></li><li>Invoke Quick Fix by clicking on the red icon with an X on the left of line 3.  Quick Fix Scout will save the file (the <code>*</code> will disappear) and the Quick Fix dialog will open:<br>
-</li></ul><blockquote><img src='http://wiki.quick-fix-scout.googlecode.com/hg/screen_shots/QFS_Tutorial_QFD1_with_annotations.png' />
+</li></ul><blockquote><img src='https://github.com/brunyuriy/quick-fix-scout/wiki/QFS_Tutorial_QFD1_with_annotations.png' />
 </blockquote><ul><li>Note three changes as compared to the same dialog without Quick Fix Scout: <a href='Hidden comment: 
 [https://github.com/brunyuriy/quick-fix-scout/wiki/QFS_Tutorial_Eclipse_QFD1.png]
 '></a><br>

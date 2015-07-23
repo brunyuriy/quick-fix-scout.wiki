@@ -43,6 +43,6 @@ At this moment your code should have no compilation errors.
   1. Run the configuration by clicking `Run` button.
 
 In case you cannot find run icon, I have added a screenshot below that contains the run icon in a red square:
-![http://wiki.quick-fix-scout.googlecode.com/hg/screen_shots/Eclipse_RunIcon.png](http://wiki.quick-fix-scout.googlecode.com/hg/screen_shots/Eclipse_RunIcon.png)
+![Eclipse Run Icon](https://github.com/brunyuriy/quick-fix-scout/wiki/Eclipse_RunIcon.png)
 
 **TODO: Give link to code styles and development practices when added.**

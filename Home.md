@@ -10,7 +10,7 @@ The plug-in has two features:
 
 [Troubleshooting](Troubleshooting.md) details.
 
-![http://wiki.quick-fix-scout.googlecode.com/hg/screen_shots/QF.jpg](http://wiki.quick-fix-scout.googlecode.com/hg/screen_shots/QF.jpg)
+![QF screen shot](https://github.com/brunyuriy/quick-fix-scout/wiki/QF.jpg)
 
 <h2> <font color='red'> Requirements & Tested On </font> </h2>
 

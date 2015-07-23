@@ -1,0 +1,126 @@
+Quick Fix session started. Current time = 1/15/12 6:08 PM
+Delay before the current session = 12/31/69 4:00 PM => 00:00:003
+Delay before the local speculation completed = 12/31/69 4:00 PM => 00:00:001
+Delay before the analysis completion = 12/31/69 4:00 PM => 00:00:001
+Speculative analysis is running: true
+The following proposals are offered by the Eclipse:
+01-) Change to 'Filer' (javax.annotation.processing)
+02-) Change to 'FileView' (javax.swing.filechooser)
+03-) Change to 'Filler' (javax.swing.Box)
+04-) Change to 'Filter' (java.nio.file.DirectoryStream)
+05-) Change to 'Filter' (java.util.logging)
+06-) Change to 'FileTime' (java.nio.file.attribute)
+07-) Change to 'Filter' (javax.imageio.spi.ServiceRegistry)
+08-) Change to 'Filter' (javax.xml.crypto.dsig.spec.XPathType)
+09-) Import 'File' (java.io)
+10-) Change to 'Files' (java.nio.file)
+11-) Change to 'FileLock' (java.nio.channels)
+12-) Create class 'File'
+13-) Create interface 'File'
+14-) Create enum 'File'
+15-) Add type parameter 'File' to 'main(String[])'
+16-) Fix project setup...
+The following proposals are offered by the speculative analysis:
+01-) (0) Import 'File' (java.io)
+02-) (0) Change to 'FileTime' (java.nio.file.attribute)
+03-) (0) Change to 'Filer' (javax.annotation.processing)
+04-) (0) Change to 'FileView' (javax.swing.filechooser)
+05-) (0) Add type parameter 'File' to 'main(String[])'
+06-) (0) Change to 'FileLock' (java.nio.channels)
+07-) (0) Change to 'Files' (java.nio.file)
+08-) (0) Change to 'Filter' (java.util.logging)
+09-) (1) Create interface 'File'
+10-) (1) Fix project setup...
+11-) (1) Create class 'File'
+12-) (1) Create enum 'File'
+Number of compilation errors before the proposal selected = 1
+User selected proposal = Import 'File' (java.io)
+Number of compilation errors after the proposal selected = 0
+Quick Fix session is completed. Current time = 1/15/12 6:09 PM
+Quick Fix session lasted for = 00:00:009
+
+User undid proposal = Import 'File' (java.io)
+
+Quick Fix session started. Current time = 1/15/12 6:09 PM
+Delay before the current session = 12/31/69 4:00 PM => 00:00:003
+Delay before the local speculation completed = 12/31/69 4:00 PM => 00:00:000
+Delay before the analysis completion = 12/31/69 4:00 PM => 00:00:000
+Speculative analysis is running: true
+The following proposals are offered by the Eclipse:
+01-) Change to 'Filer' (javax.annotation.processing)
+02-) Change to 'FileView' (javax.swing.filechooser)
+03-) Change to 'Filler' (javax.swing.Box)
+04-) Change to 'Filter' (java.nio.file.DirectoryStream)
+05-) Change to 'Filter' (java.util.logging)
+06-) Change to 'FileTime' (java.nio.file.attribute)
+07-) Change to 'Filter' (javax.imageio.spi.ServiceRegistry)
+08-) Change to 'Filter' (javax.xml.crypto.dsig.spec.XPathType)
+09-) Import 'File' (java.io)
+10-) Change to 'Files' (java.nio.file)
+11-) Change to 'FileLock' (java.nio.channels)
+12-) Create class 'File'
+13-) Create interface 'File'
+14-) Create enum 'File'
+15-) Add type parameter 'File' to 'main(String[])'
+16-) Fix project setup...
+The following proposals are offered by the speculative analysis:
+01-) (0) Import 'File' (java.io)
+02-) (0) Change to 'FileTime' (java.nio.file.attribute)
+03-) (0) Change to 'Filer' (javax.annotation.processing)
+04-) (0) Change to 'FileView' (javax.swing.filechooser)
+05-) (0) Add type parameter 'File' to 'main(String[])'
+06-) (0) Change to 'FileLock' (java.nio.channels)
+07-) (0) Change to 'Files' (java.nio.file)
+08-) (0) Change to 'Filter' (java.util.logging)
+09-) (1) Create interface 'File'
+10-) (1) Fix project setup...
+11-) (1) Create class 'File'
+12-) (1) Create enum 'File'
+Number of compilation errors before the proposal selected = 1
+User selected proposal = Change to 'Filter' (java.util.logging)
+Number of compilation errors after the proposal selected = 0
+Quick Fix session is completed. Current time = 1/15/12 6:09 PM
+Quick Fix session lasted for = 00:00:003
+
+User undid proposal = Change to 'Filter' (java.util.logging)
+
+Quick Fix session started. Current time = 1/15/12 6:09 PM
+Delay before the current session = 12/31/69 4:00 PM => 00:00:016
+Delay before the local speculation completed = 12/31/69 4:00 PM => 00:00:000
+Delay before the analysis completion = 12/31/69 4:00 PM => 00:00:000
+Speculative analysis is running: true
+The following proposals are offered by the Eclipse:
+01-) Change to 'Filer' (javax.annotation.processing)
+02-) Change to 'FileView' (javax.swing.filechooser)
+03-) Change to 'Filler' (javax.swing.Box)
+04-) Change to 'Filter' (java.nio.file.DirectoryStream)
+05-) Change to 'Filter' (java.util.logging)
+06-) Change to 'FileTime' (java.nio.file.attribute)
+07-) Change to 'Filter' (javax.imageio.spi.ServiceRegistry)
+08-) Change to 'Filter' (javax.xml.crypto.dsig.spec.XPathType)
+09-) Import 'File' (java.io)
+10-) Change to 'Files' (java.nio.file)
+11-) Change to 'FileLock' (java.nio.channels)
+12-) Create class 'File'
+13-) Create interface 'File'
+14-) Create enum 'File'
+15-) Add type parameter 'File' to 'main(String[])'
+16-) Fix project setup...
+The following proposals are offered by the speculative analysis:
+01-) (0) Import 'File' (java.io)
+02-) (0) Change to 'FileTime' (java.nio.file.attribute)
+03-) (0) Change to 'Filer' (javax.annotation.processing)
+04-) (0) Change to 'FileView' (javax.swing.filechooser)
+05-) (0) Add type parameter 'File' to 'main(String[])'
+06-) (0) Change to 'FileLock' (java.nio.channels)
+07-) (0) Change to 'Files' (java.nio.file)
+08-) (0) Change to 'Filter' (java.util.logging)
+09-) (1) Create interface 'File'
+10-) (1) Fix project setup...
+11-) (1) Create class 'File'
+12-) (1) Create enum 'File'
+Number of compilation errors before the proposal selected = 1
+User closed popup window without selecting a proposal.
+Quick Fix session is completed. Current time = 1/15/12 6:09 PM
+Quick Fix session lasted for = 00:00:003
+

@@ -3,7 +3,7 @@
 # Requirements #
   * [Eclipse 3.7.1 Classic](http://www.eclipse.org/downloads/packages/eclipse-classic-371/indigosr1)
   * [Eclipse 3.7.2 Classic](http://www.eclipse.org/downloads/packages/eclipse-classic-372/indigosr2)
-If you use a different version of Eclipse Classic, but still want to use Quick Fix Scout, please create an [enhancement request](http://code.google.com/p/quick-fix-scout/issues/entry).
+If you use a different version of Eclipse Classic, but still want to use Quick Fix Scout, please create an [enhancement request](https://github.com/brunyuriy/quick-fix-scout/issues/new).
 
 # How to Install #
   * Make sure that you have downloaded (or using) an Eclipse Classic. To see your version of Eclipse: `Help ⇒ About Eclipse SDK`. You should see a dialog similar to the below screen shot (version might be different). Make sure that the first line says `Eclipse SDK` (not `Eclipse for Java Developers`, etc.).
@@ -23,7 +23,7 @@ If you use a different version of Eclipse Classic, but still want to use Quick F
   * Download the appropriate featured zip file for your version of Eclipse from the [downloads list](https://github.com/brunyuriy/quick-fix-scout/tree/master/releases) and extract it in the `Eclipse/dropins/` folder.
   * Optionally enable the QF Evaluator feature through the preference pages (`Eclipse ⇒ Preferences` on Mac and `Window ⇒ Preferences` on Windows). The other feature, QF Observer, is enabled by default. When you enable or disable a plug-in through preference pages and click 'apply', your preferences are saved in your Workspace and are remembered whenever you use the same Workspace again. If you change your Workspace, you need to activate the plug-ins again. A sample preference page is given below for QFS.  If you cannot see the preference pages, then see the [troubleshooting wiki page](https://github.com/brunyuriy/quick-fix-scout/wiki/Troubleshooting).
 
-http://wiki.quick-fix-scout.googlecode.com/hg/screen_shots/QFS_PreferencePage.PNG
+![QFS Preference Page](https://github.com/brunyuriy/quick-fix-scout/wiki/QFS_PreferencePage.PNG)
 
   * [Test the installation](#How_to_Test_Installation)
   * [Optional, but highly recommended] Configure your views with filters. Whenever you open a project, additional 'shadow' projects will be created automatically in your Workspace (one for each feature you are using). They start with prefix `DO_NOT_DELETE`. Please don’t close these projects. To avoid ever seeing these shadow projects, perform the following configuration once for each workspace.
@@ -47,7 +47,7 @@ http://wiki.quick-fix-scout.googlecode.com/hg/screen_shots/QFS_PreferencePage.PN
 
 ## QF Evaluator Feature ##
   * Open Eclipse.
-  * Make sure that QF Scout feature is enabled ('enable Quick Fix Scout selected' in Quick Fix Scout preference page, see [above](#How_to_Install.md)).
+  * Make sure that QF Scout feature is enabled ('enable Quick Fix Scout selected' in Quick Fix Scout preference page, see above).
   * In a file in the Eclipse editor, introduce a compilation error.
   * For that compilation error, Eclipse will offer a quick fix, invoke it by mouse click or keyboard shortcut. Please note that at this moment, hovering mouse over the compilation error (which also invokes quick fix) is not augmented.
   * In the quick fix dialog, you should see the compilation-error prediction (a number in parentheses) on the left side of each proposal.

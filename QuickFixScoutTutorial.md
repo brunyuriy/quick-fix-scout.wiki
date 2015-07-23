@@ -17,7 +17,7 @@
 </li></ol></li><li>Invoke Quick Fix by clicking on the red icon with an X on the left of line 3.  Quick Fix Scout will save the file (the <code>*</code> will disappear) and the Quick Fix dialog will open:<br>
 </li></ul><blockquote><img src='http://wiki.quick-fix-scout.googlecode.com/hg/screen_shots/QFS_Tutorial_QFD1_with_annotations.png' />
 </blockquote><ul><li>Note three changes as compared to the same dialog without Quick Fix Scout: <a href='Hidden comment: 
-[http://wiki.quick-fix-scout.googlecode.com/hg/screen_shots/QFS_Tutorial_Eclipse_QFD1.png]
+[https://github.com/brunyuriy/quick-fix-scout/wiki/QFS_Tutorial_Eclipse_QFD1.png]
 '></a><br>
 <ol><li>Each Quick Fix suggestion has a number (in parentheses) on the left that indicates how many compilation error will remain after applying this suggestion.  For example, the suggestion <code>Change to 'String'</code> will fix all compilation errors.  ("N/A" or "?" indicate that Quick Fix Scout could not compute the number.)<br>
 </li><li>The suggestions are sorted by the number of errors they fix.<br>
@@ -35,15 +35,15 @@ Quick Fix Scout can also add new suggestions:<br>
   }<br>
 </code></pre>
 </li></ul><blockquote>You will see: <br>
-<a href='http://wiki.quick-fix-scout.googlecode.com/hg/screen_shots/QFS_Tutorial_Code2.PNG'>http://wiki.quick-fix-scout.googlecode.com/hg/screen_shots/QFS_Tutorial_Code2.PNG</a></blockquote>
+<a href='https://github.com/brunyuriy/quick-fix-scout/wiki/QFS_Tutorial_Code2.PNG'>https://github.com/brunyuriy/quick-fix-scout/wiki/QFS_Tutorial_Code2.PNG</a></blockquote>
 
 <ul><li>Invoke Quick Fix on the second compilation error by clicking on the red icon with an X on the left of line 6.  The Quick Fix dialog will open:</li></ul>
 
 <a href='Hidden comment: 
 Below is carefully crafted so that two images would fit into one line. Do not play with the settings.
-<img src="http://wiki.quick-fix-scout.googlecode.com/hg/screen_shots/QFS_Tutorial_QFD2_with_annotations.png" width=389 /><img src="http://wiki.quick-fix-scout.googlecode.com/hg/screen_shots/QFS_Tutorial_Eclipse_QFD2.png" width=363 align="top"/>
+<img src="https://github.com/brunyuriy/quick-fix-scout/wiki/QFS_Tutorial_QFD2_with_annotations.png" width=389 /><img src="https://github.com/brunyuriy/quick-fix-scout/wiki/QFS_Tutorial_Eclipse_QFD2.png" width=363 align="top"/>
 '></a><br>
-<blockquote><img src='http://wiki.quick-fix-scout.googlecode.com/hg/screen_shots/QFS_Tutorial_QFD2_with_annotations.png' />
+<blockquote><img src='https://github.com/brunyuriy/quick-fix-scout/wiki/QFS_Tutorial_QFD2_with_annotations.png' />
 </blockquote><ul><li>The top suggestion is a new suggestion that you would not see without Quick Fix Scout.  Quick Fix Scout found that this suggestion existed for elsewhere in the project, but fixed this error, and more errors than all other local suggestions.  Quick Fix Scout makes it clear that this this suggestion is not local in two ways:<br>
 <ol><li>adding the file name, line number, and character number (<code>QFSTutorial.java:3:13</code>) after the (0) to indicate from where the suggestion came.  (If Quick Fix Scout has trouble computing this location, the (0) will be followed by "!".)<br>
 </li><li>adding extra context information. For example, here, instead of just saying <code>"Change to 'String'"</code>, the suggestion says <code>"Change 'string' to 'String'"</code>.<br>

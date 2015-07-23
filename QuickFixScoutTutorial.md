@@ -35,7 +35,8 @@ Quick Fix Scout can also add new suggestions:<br>
   }<br>
 </code></pre>
 </li></ul><blockquote>You will see: <br>
-<a href='https://github.com/brunyuriy/quick-fix-scout/wiki/QFS_Tutorial_Code2.PNG'>https://github.com/brunyuriy/quick-fix-scout/wiki/QFS_Tutorial_Code2.PNG</a></blockquote>
+![QFS Tutorial Code](https://github.com/brunyuriy/quick-fix-scout/wiki/QFS_Tutorial_Code2.PNG)
+</a></blockquote>
 
 <ul><li>Invoke Quick Fix on the second compilation error by clicking on the red icon with an X on the left of line 6.  The Quick Fix dialog will open:</li></ul>
 

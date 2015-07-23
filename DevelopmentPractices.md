@@ -1,4 +1,4 @@
-**Note:** This document is taken from development practices for Synoptic (another cool project developed at UW) and modified according to Quick Fix Scout project's needs. For the original document see: http://code.google.com/p/synoptic/wiki/DocsDevelopmentPractices
+**Note:** This document is taken from development practices for Synoptic (another cool project developed at UW) and modified according to Quick Fix Scout project's needs. For the original document see: https://github.com/ModelInference/synoptic/wiki/DocsDevelopmentPractices
 
 # Introduction #
 

@@ -9,7 +9,7 @@ There are 2 ways to send me the logs:
     1. If you want to send the logs every time you open Eclipse, check ‘Send logs periodically’ box. When you hit ‘Apply’, your preference will be saved.
   1. Send the logs to kivancmuslu at gmail dot com manually. The logs are stored inside a directory called 'Quick`_`Fix`_`Usage' under your home directory. You can zip this directory and send it to me. You are free to delete the logs afterwards.
 
-![http://wiki.quick-fix-scout.googlecode.com/hg/screen_shots/Observer_Send_Logs_Auto.png](http://wiki.quick-fix-scout.googlecode.com/hg/screen_shots/Observer_Send_Logs_Auto.png)
+![Observer Send Logs Auto](https://github.com/brunyuriy/quick-fix-scout/wiki/Observer_Send_Logs_Auto.png)
 
 **Figure 1: Sending Logs Automatically**
 
@@ -29,13 +29,13 @@ In addition to these logs, if the snapshot feature is activated through the pref
   * Snapshot size is less than 20 MB.
 Snapshot is a complete zip of your project folder. If the snapshot is larger than 20 MB. it is immediately deleted (after creation). If not, it is stored to your log directory with a unique timestamp. Finally, snapshot feature is disabled by default, you need to activate it after the installation (see below screen shot).
 
-[Example usage log file](http://wiki.quick-fix-scout.googlecode.com/hg/files/usage_example.txt)
+[Example usage log file](https://github.com/brunyuriy/quick-fix-scout/wiki/usage_example.txt)
 
-[Example debug log file](http://wiki.quick-fix-scout.googlecode.com/hg/files/debug_example.txt)
+[Example debug log file](https://github.com/brunyuriy/quick-fix-scout/wiki/debug_example.txt)
 
-[Example snapshot](http://wiki.quick-fix-scout.googlecode.com/hg/files/snapshot_example.zip)
+[Example snapshot](https://github.com/brunyuriy/quick-fix-scout/wiki/snapshot_example.zip)
 
-![http://wiki.quick-fix-scout.googlecode.com/hg/screen_shots/Observer_Snapshot.png](http://wiki.quick-fix-scout.googlecode.com/hg/screen_shots/Observer_Snapshot.png)
+![Observer Snapshot](https://github.com/brunyuriy/quick-fix-scout/wiki/Observer_Snapshot.png)
 
 **Figure 2: Activating Snapshot Feature**
 

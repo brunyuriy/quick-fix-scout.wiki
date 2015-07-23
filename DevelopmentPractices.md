@@ -30,7 +30,6 @@ Throughout this process, it is critical that you communicate any difficulties as
   * If the problem is issue-specific then leave a comment on the issue page.
   * General comments/questions/concerns should be sent to the synoptic mailing list: quick-fix-scout@googlegroups.com
   * You can often find and chat with developers on google chat:
-    * [Developer list and their gchat ids](http://code.google.com/p/quick-fix-scout/people/list)
     * Contact Kivanc via `kivancmuslu@gmail`
   * More private concerns should be sent directly to Kivanc/Yuriy/Mike/David.
 
@@ -73,7 +72,7 @@ The following set of guidelines should be followed to create useful issues:
 
   * To begin work on a new issue, first list yourself as the issue `Owner` and change the `Status` of the issue to `Started`.
 
-  * In general, each active issue should have its own named branch in the hg repository. For example, work on [issue 77](https://code.google.com/p/quick-fix-scout/issues/detail?id=77) would occur in the `Issue77` branch.
+  * In general, each active issue should have its own named branch in the hg repository. For example, work on issue 77 would occur in the `Issue77` branch.
 
   * Always branch off issue-specific branches from the latest revision in the `default` branch:
 ```

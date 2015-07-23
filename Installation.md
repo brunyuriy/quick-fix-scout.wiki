@@ -7,7 +7,8 @@ If you use a different version of Eclipse Classic, but still want to use Quick F
 
 # How to Install #
   * Make sure that you have downloaded (or using) an Eclipse Classic. To see your version of Eclipse: `Help ⇒ About Eclipse SDK`. You should see a dialog similar to the below screen shot (version might be different). Make sure that the first line says `Eclipse SDK` (not `Eclipse for Java Developers`, etc.).
-![http://wiki.quick-fix-scout.googlecode.com/hg/screen_shots/Eclipse_Version.png](http://wiki.quick-fix-scout.googlecode.com/hg/screen_shots/Eclipse_Version.png)
+
+![Eclipse Version](https://github.com/brunyuriy/quick-fix-scout/wiki/Eclipse_Version.png)
 
 ## Automated Installation ##
   * Open `Help ⇒ Install New Software...`

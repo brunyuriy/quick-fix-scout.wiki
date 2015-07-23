@@ -1,4 +1,4 @@
-  * Install Quick Fix Scout. (See [how to install Quick Fix Scout](Installation.md).)
+  * Install Quick Fix Scout. (See [how to install Quick Fix Scout](https://github.com/brunyuriy/quick-fix-scout/wiki/Installation).)
   * Open Eclipse and create a new project called "QFS Tutorial".
   * Create a new `class` called `QFSTutorial` in the `default` package.
   * Copy and paste the following code:
@@ -52,6 +52,6 @@ Below is carefully crafted so that two images would fit into one line. Do not pl
 
 <h1>Troubleshooting</h1>
 <ul><li>Please note that Quick Fix Scout does not work when you hover your mouse on the compilation error.<br>
-</li><li>If any part of the tutorial fails, make sure Quick Fix Scout is installed and configured correctly.  See <a href='Installation.md'>how to install Quick Fix Scout</a>.<br>
+</li><li>If any part of the tutorial fails, make sure Quick Fix Scout is installed and configured correctly.  See <a href='https://github.com/brunyuriy/quick-fix-scout/wiki/Installation'>how to install Quick Fix Scout</a>.<br>
 </li><li>Sometimes, Quick Fix Scout may take a few seconds to update the Quick Fix dialog.  Be patient.<br>
-</li><li>See <a href='Troubleshooting.md'>general Quick Fix Scout troubleshooting guidelines</a>.
+</li><li>See <a href='https://github.com/brunyuriy/quick-fix-scout/wiki/Troubleshooting'>general Quick Fix Scout troubleshooting guidelines</a>.

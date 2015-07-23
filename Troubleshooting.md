@@ -85,7 +85,7 @@ The `Problems View` is cluttered with shadow project information. As an example,
 
 In the above instructions, `Down Arrow` is in the red box in this image:
 
-http://wiki.quick-fix-scout.googlecode.com/hg/screen_shots/Eclipse_PackageExplorer.PNG
+![EclipsePackage Explorer](http://wiki.quick-fix-scout.googlecode.com/hg/screen_shots/Eclipse_PackageExplorer.PNG)
 
 # Quick Fix Dialog does not have QFS additions #
 
@@ -107,13 +107,13 @@ You need to first determine whether the speculative analysis is running in the b
   1. If the speculative analysis is running, it should save that file and you should not see the star at the top right anymore.
 
 After the check, if you know that the speculative analysis is running, give it some more time (depends on project size and computer speed, but should not be more than a minute).
-If the speculative analysis not running anymore (your file is not auto-saved) or if you haven't received updated information even after a minute, please send me a bug report. See [Troubleshooting](Troubleshooting.md) for more details.
-In any case, the plug-in should behave correctly after you close and reopen Eclipse.
+If the speculative analysis not running anymore (your file is not auto-saved) or if you haven't received updated information even after a minute, please send me a bug report. 
+The plug-in should behave correctly after you close and reopen Eclipse.
 
 # No preference pages for Observer or Evaluator #
 
 ## Problem ##
-You followed every step exactly as mentioned in the [installation guidelines](Installation.md) and you are using the correct version of Eclipse, however QFS plug-in still does not load (i.e., you don't see preference pages for Observer and Evaluator).
+You followed every step exactly as mentioned in the [installation guidelines](https://github.com/brunyuriy/quick-fix-scout/wiki/Installation) and you are using the correct version of Eclipse, however QFS plug-in still does not load (i.e., you don't see preference pages for Observer and Evaluator).
 
 ## Possible Solution: Close Eclipse and reopen it ##
 
@@ -129,12 +129,12 @@ eclipse.exe -clean
 ```
 
 ## Possible Solution: Fresh Eclipse Installation ##
-Unzip a new copy of Eclipse and make a fresh [installation](Installation.md).
+Unzip a new copy of Eclipse and make a fresh [installation](https://github.com/brunyuriy/quick-fix-scout/wiki/Installation).
 
-If none of above solved your problem, please [submit a bug report](http://code.google.com/p/quick-fix-scout/issues/list).
+If none of above solved your problem, please [submit a bug report](https://github.com/brunyuriy/quick-fix-scout/issues).
 
 # Reporting Bugs #
-Quick Fix Scout (QFS) plug-in has the following limitations at the moment. If you have a problem that is not listed here, please [submit a bug report](http://code.google.com/p/quick-fix-scout/issues/list). Thanks!
+Quick Fix Scout (QFS) plug-in has the following limitations at the moment. If you have a problem that is not listed here, please [submit a bug report](https://github.com/brunyuriy/quick-fix-scout/issues). Thanks!
 
 ## Limitations ##
 Problems listed under this category applies to both features (evaluator and observer)
